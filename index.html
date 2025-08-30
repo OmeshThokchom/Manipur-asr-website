@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Manipuri ASR - Advanced Automatic Speech Recognition for the Manipuri language with real-time transcription and API integration.">
+    <meta name="keywords" content="Manipuri ASR, Speech Recognition, Meitei Mayek, AI Technology, Language Processing">
+    <meta name="author" content="Manipuri ASR Team">
+    <meta property="og:title" content="Manipuri ASR - AI-Powered Speech Recognition">
+    <meta property="og:description" content="Revolutionary Automatic Speech Recognition for the Manipuri language with real-time transcription and API integration.">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    
+    <title>Manipuri ASR - AI-Powered Speech Recognition</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="assets/js/tailwind.config.js"></script>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- External Libraries -->
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body class="bg-dark-900 text-white font-sans min-h-screen flex flex-col">
+    <!-- Particle Background -->
+    <div id="particles-js" class="particle-bg"></div>
+
+    <!-- Navigation -->
+    <nav class="glass-dark fixed w-full z-50 py-4 px-6 md:px-12 flex justify-between items-center">
+        <div class="flex items-center">
+            <div class="w-10 h-10 rounded-full bg-gradient-to-r from-primary-500 to-primary-700 flex items-center justify-center mr-3">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 01-3-3V5a3 3 0 116 0v6a3 3 0 01-3 3z" />
+                </svg>
+            </div>
+            <h1 class="text-xl font-display font-bold">Manipuri<span class="gradient-text">ASR</span></h1>
+        </div>
+        
+        <div class="hidden md:flex space-x-8">
+            <a href="#demo" class="hover:text-primary-400 transition-colors">Demo</a>
+            <a href="#api" class="hover:text-primary-400 transition-colors">API</a>
+            <a href="#features" class="hover:text-primary-400 transition-colors">Features</a>
+        </div>
+        
+        <div class="flex space-x-4">
+            <a href="#demo" class="px-4 py-2 rounded-lg bg-primary-600 hover:bg-primary-700 transition-colors text-sm font-medium">Try Inference</a>
+            <a href="#api" class="px-4 py-2 rounded-lg glass hover:bg-white/10 transition-colors text-sm font-medium">Get API Key</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative hero-content pt-32 pb-20 px-6 md:px-12 flex flex-col items-center text-center">
+        <div class="max-w-4xl mx-auto">
+            <div class="inline-flex items-center px-4 py-1 rounded-full bg-primary-500/10 border border-primary-500/30 text-primary-400 text-sm mb-6">
+                <span class="w-2 h-2 rounded-full bg-primary-500 mr-2 animate-pulse"></span>
+                AI-Powered Speech Recognition
+            </div>
+            
+            <h1 class="text-4xl md:text-6xl font-display font-bold mb-6">
+                <span class="gradient-text">Manipuri ASR</span> – 
+                <span class="text-white">Powered by AI</span>
+            </h1>
+            
+            <p class="text-xl text-gray-300 max-w-2xl mx-auto mb-10">
+                Revolutionary Automatic Speech Recognition for the Manipuri language, featuring real-time transcription and seamless API integration with support for Meitei Mayek script.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#demo" class="px-8 py-4 rounded-xl bg-primary-600 hover:bg-primary-700 transition-colors font-medium glow-border flex items-center justify-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z" />
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                    Try Live Demo
+                </a>
+                <a href="#api" class="px-8 py-4 rounded-xl glass hover:bg-white/10 transition-colors font-medium flex items-center justify-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
+                    </svg>
+                    Developer API
+                </a>
+            </div>
+        </div>
+        
+        <div class="mt-20 glass-dark rounded-2xl p-8 max-w-4xl w-full floating-card">
+            <div class="flex items-center justify-center mb-4">
+                <div class="w-3 h-3 rounded-full bg-green-500 mr-2"></div>
+                <span class="text-sm text-gray-300">Language Code: <span class="font-mono text-primary-400">mni-Mtei</span> (ISO 639-3)</span>
+            </div>
+            <p class="text-center meitei-mayek text-2xl mb-2">ꯃꯅꯤꯄꯨꯔꯤ ꯂꯣꯟꯒꯤ ꯑꯦ.ꯑꯦꯁ.ꯑꯥꯔ꯭ꯁ ꯇꯦꯛꯅꯣꯂꯣꯖꯤꯗꯥ ꯑꯀꯨꯞꯄꯥ ꯐ꯭ꯔꯦꯃꯋꯥꯔꯛꯀꯤꯗꯃꯛꯇꯥ ꯇꯔꯥꯝꯅꯥ ꯐꯣꯡꯈꯤ꯫</p>
+            <p class="text-center text-gray-400">Welcome to the future of Manipuri language technology with our cutting-edge ASR framework.</p>
+        </div>
+    </section>
+
+    <!-- Inference Demo Section -->
+    <section id="demo" class="py-20 px-6 md:px-12">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-display font-bold mb-4">Real-Time <span class="gradient-text">Speech Recognition</span></h2>
+                <p class="text-xl text-gray-300 max-w-2xl mx-auto">Experience our powerful ASR system with instant transcription for Manipuri language audio.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8 items-start">
+                <div class="glass-dark rounded-2xl p-8">
+                    <h3 class="text-xl font-semibold mb-6 flex items-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mr-2 text-primary-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 13h6m-3-3v6m5 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                        </svg>
+                        Upload Audio File
+                    </h3>
+                    
+                    <div class="dropzone rounded-xl p-8 text-center mb-6 cursor-pointer" id="dropzone">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 mx-auto text-gray-400 mb-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12" />
+                        </svg>
+                        <p class="text-gray-300">Drag & drop your audio file here</p>
+                        <p class="text-sm text-gray-500 mt-2">or click to browse (MP3, WAV, FLAC)</p>
+                        <input type="file" class="hidden" id="fileInput" accept="audio/*">
+                    </div>
+                    
+                    <div class="text-center mb-6">
+                        <p class="text-gray-400 mb-4">- OR -</p>
+                    </div>
+                    
+                    <h3 class="text-xl font-semibold mb-6 flex items-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mr-2 text-primary-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 01-3-3V5a3 3 0 116 0v6a3 3 0 01-3 3z" />
+                        </svg>
+                        Record Audio
+                    </h3>
+                    
+                    <div class="text-center">
+                        <button id="recordBtn" class="record-btn mx-auto w-16 h-16 rounded-full bg-red-500 hover:bg-red-600 flex items-center justify-center text-white">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 01-3-3V5a3 3 0 116 0v6a3 3 0 01-3 3z" />
+                            </svg>
+                        </button>
+                        <p id="recordStatus" class="text-sm text-gray-400 mt-3">Click to start recording</p>
+                    </div>
+                </div>
+                
+                <div class="glass-dark rounded-2xl p-8">
+                    <h3 class="text-xl font-semibold mb-6 flex items-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mr-2 text-primary-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                        </svg>
+                        Transcription Result
+                    </h3>
+                    
+                    <div class="transcript-area p-6 mb-6">
+                        <p id="transcript" class="meitei-mayek text-xl text-center py-8 text-gray-400">ꯑꯗꯣꯝꯒꯤ ꯑꯣꯗꯤꯑꯣ ꯑꯗꯣꯝꯒꯤ ꯊꯤꯔꯛꯄꯥ ꯃꯇꯃꯗꯥ ꯎꯔꯒꯥ ꯑꯩꯈꯣꯏꯒꯤ ꯑꯦ.ꯑꯦꯁ.ꯑꯥꯔ꯭ꯁ ꯁꯤꯁꯇꯦꯃꯇꯥ ꯑꯦꯅꯦꯂꯥꯏꯖꯒꯅꯤ...</p>
+                    </div>
+                    
+                    <div class="flex justify-between">
+                        <div>
+                            <p class="text-sm text-gray-400">Detected Language: <span class="text-primary-400">Manipuri (mni-Mtei)</span></p>
+                            <p class="text-sm text-gray-400">Confidence: <span id="confidence" class="text-primary-400">--</span></p>
+                        </div>
+                        <button id="copyBtn" class="px-4 py-2 rounded-lg glass hover:bg-white/10 transition-colors text-sm flex items-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2m0 0h2a2 2 0 012 2v3m2 4H10m0 0l3-3m-3 3l3 3" />
+                            </svg>
+                            Copy Text
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- API Showcase Section -->
+    <section id="api" class="py-20 px-6 md:px-12 bg-dark-800">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-display font-bold mb-4">Simple <span class="gradient-text">API Integration</span></h2>
+                <p class="text-xl text-gray-300 max-w-2xl mx-auto">Easily integrate Manipuri ASR into your applications with our developer-friendly API.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8 mb-16">
+                <div class="glass-dark rounded-2xl p-6">
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 rounded-lg bg-orange-500/10 flex items-center justify-center mr-3">
+                            <span class="text-orange-500 font-mono font-bold">{}</span>
+                        </div>
+                        <h3 class="text-lg font-semibold">Python</h3>
+                    </div>
+                    
+                    <div class="code-block p-4 rounded-lg mb-4 text-sm overflow-x-auto">
+                        <pre class="text-gray-300"><code>import requests
+
+url = "https://api.manipuriasr.com/v1/transcribe"
+api_key = "your_api_key_here"
+
+files = {"audio": open("audio.wav", "rb")}
+headers = {"Authorization": f"Bearer {api_key}"}
+
+response = requests.post(url, files=files, headers=headers)
+transcript = response.json()
+
+print(transcript['text'])</code></pre>
+                    </div>
+                    
+                    <button class="w-full py-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors text-sm flex items-center justify-center copy-code">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2m0 0h2a2 2 0 012 2v3m2 4H10m0 0l3-3m-3 3l3 3" />
+                        </svg>
+                        Copy Code
+                    </button>
+                </div>
+                
+                <div class="glass-dark rounded-2xl p-6">
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 rounded-lg bg-green-500/10 flex items-center justify-center mr-3">
+                            <span class="text-green-500 font-mono font-bold">JS</span>
+                        </div>
+                        <h3 class="text-lg font-semibold">Node.js</h3>
+                    </div>
+                    
+                    <div class="code-block p-4 rounded-lg mb-4 text-sm overflow-x-auto">
+                        <pre class="text-gray-300"><code>const axios = require('axios');
+const fs = require('fs');
+
+const transcribeAudio = async () => {
+  const formData = new FormData();
+  formData.append('audio', fs.createReadStream('audio.wav'));
+  
+  const response = await axios.post(
+    'https://api.manipuriasr.com/v1/transcribe',
+    formData,
+    {
+      headers: {
+        'Authorization': `Bearer ${process.env.ASR_API_KEY}`,
+        'Content-Type': 'multipart/form-data'
+      }
+    }
+  );
+  
+  console.log(response.data.text);
+};
+
+transcribeAudio();</code></pre>
+                    </div>
+                    
+                    <button class="w-full py-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors text-sm flex items-center justify-center copy-code">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2m0 0h2a2 2 0 012 2v3m2 4H10m0 0l3-3m-3 3l3 3" />
+                        </svg>
+                        Copy Code
+                    </button>
+                </div>
+                
+                <div class="glass-dark rounded-2xl p-6">
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 rounded-lg bg-purple-500/10 flex items-center justify-center mr-3">
+                            <span class="text-purple-500 font-mono font-bold">$</span>
+                        </div>
+                        <h3 class="text-lg font-semibold">cURL</h3>
+                    </div>
+                    
+                    <div class="code-block p-4 rounded-lg mb-4 text-sm overflow-x-auto">
+                        <pre class="text-gray-300"><code>curl -X POST \
+  https://api.manipuriasr.com/v1/transcribe \
+  -H "Authorization: Bearer YOUR_API_KEY" \
+  -F "audio=@path/to/audio.wav"</code></pre>
+                    </div>
+                    
+                    <button class="w-full py-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors text-sm flex items-center justify-center copy-code">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2m0 0h2a2 2 0 012 2v3m2 4H10m0 0l3-3m-3 3l3 3" />
+                        </svg>
+                        Copy Code
+                    </button>
+                </div>
+            </div>
+            
+            <div class="glass-dark rounded-2xl p-8 text-center">
+                <h3 class="text-2xl font-semibold mb-4">Ready to get started?</h3>
+                <p class="text-gray-300 mb-6">Get your API key and start integrating Manipuri ASR into your applications today.</p>
+                <a href="#" class="inline-flex items-center px-6 py-3 rounded-xl bg-primary-600 hover:bg-primary-700 transition-colors font-medium">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 7a2 2 0 012 2m4 0a6 6 0 01-7.743 5.743L11 17H9v2H7v2H4a1 1 0 01-1-1v-2.586a1 1 0 01.293-.707l5.964-5.964A6 6 0 1121 9z" />
+                    </svg>
+                    Get API Key
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-20 px-6 md:px-12">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-display font-bold mb-4">Powerful <span class="gradient-text">Features</span></h2>
+                <p class="text-xl text-gray-300 max-w-2xl mx-auto">Our ASR system is designed specifically for the Manipuri language with cutting-edge technology.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="feature-card glass-dark rounded-2xl p-6 text-center">
+                    <div class="w-16 h-16 mx-auto rounded-xl bg-blue-500/10 flex items-center justify-center mb-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-blue-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Real-time Transcription</h3>
+                    <p class="text-gray-400">Process audio instantly with low-latency transcription powered by advanced neural networks.</p>
+                </div>
+                
+                <div class="feature-card glass-dark rounded-2xl p-6 text-center">
+                    <div class="w-16 h-16 mx-auto rounded-xl bg-green-500/10 flex items-center justify-center mb-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-green-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">High Accuracy</h3>
+                    <p class="text-gray-400">Achieve industry-leading accuracy with our specialized Manipuri language models trained on diverse datasets.</p>
+                </div>
+                
+                <div class="feature-card glass-dark rounded-2xl p-6 text-center">
+                    <div class="w-16 h-16 mx-auto rounded-xl bg-purple-500/10 flex items-center justify-center mb-4">
+                        <span class="text-purple-500 meitei-mayek text-2xl font-bold">ꯃ</span>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Meitei Mayek Support</h3>
+                    <p class="text-gray-400">Native support for the traditional Meitei Mayek script with accurate character recognition.</p>
+                </div>
+                
+                <div class="feature-card glass-dark rounded-2xl p-6 text-center">
+                    <div class="w-16 h-16 mx-auto rounded-xl bg-orange-500/10 flex items-center justify-center mb-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-orange-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Lightweight API</h3>
+                    <p class="text-gray-400">Simple REST API with clear documentation makes integration into any application effortless.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="glass-dark mt-auto py-12 px-6 md:px-12">
+        <div class="max-w-6xl mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <div class="flex items-center">
+                        <div class="w-10 h-10 rounded-full bg-gradient-to-r from-primary-500 to-primary-700 flex items-center justify-center mr-3">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 01-3-3V5a3 3 0 116 0v6a3 3 0 01-3 3z" />
+                            </svg>
+                        </div>
+                        <h1 class="text-xl font-display font-bold">Manipuri<span class="gradient-text">ASR</span></h1>
+                    </div>
+                    <p class="text-sm text-gray-400 mt-2">Powered by cutting-edge AI technology</p>
+                </div>
+                
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                        </svg>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                        </svg>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-8 pt-8 flex flex-col md:flex-row justify-between">
+                <p class="text-gray-400 text-sm">© 2023 Manipuri ASR. All rights reserved.</p>
+                <p class="text-gray-400 text-sm mt-4 md:mt-0">Language Code: <span class="font-mono text-primary-400">mni-Mtei</span> (ISO 639-3)</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize particles.js
+        document.addEventListener('DOMContentLoaded', function() {
+            particlesJS('particles-js', {
+                particles: {
+                    number: { value: 80, density: { enable: true, value_area: 800 } },
+                    color: { value: "#0ea5e9" },
+                    shape: { type: "circle" },
+                    opacity: { value: 0.5, random: true },
+                    size: { value: 3, random: true },
+                    line_linked: {
+                        enable: true,
+                        distance: 150,
+                        color: "#38bdf8",
+                        opacity: 0.4,
+                        width: 1
+                    },
+                    move: {
+                        enable: true,
+                        speed: 2,
+                        direction: "none",
+                        random: true,
+                        straight: false,
+                        out_mode: "out",
+                        bounce: false
+                    }
+                },
+                interactivity: {
+                    detect_on: "canvas",
+                    events: {
+                        onhover: { enable: true, mode: "repulse" },
+                        onclick: { enable: true, mode: "push" },
+                        resize: true
+                    },
+                    modes: {
+                        repulse: { distance: 120, duration: 0.6 },
+                        push: { particles_nb: 4 }
+                    }
+                },
+                retina_detect: true
+            });
+        });
+
+        // Demo interaction logic
+        const dropzone = document.getElementById('dropzone');
+        const fileInput = document.getElementById('fileInput');
+        const recordBtn = document.getElementById('recordBtn');
+        const recordStatus = document.getElementById('recordStatus');
+        const transcript = document.getElementById('transcript');
+        const confidence = document.getElementById('confidence');
+        const copyBtn = document.getElementById('copyBtn');
+        
+        // File upload handling
+        dropzone.addEventListener('click', () => fileInput.click());
+        
+        dropzone.addEventListener('dragover', (e) => {
+            e.preventDefault();
+            dropzone.classList.add('dragover');
+        });
+        
+        dropzone.addEventListener('dragleave', () => {
+            dropzone.classList.remove('dragover');
+        });
+        
+        dropzone.addEventListener('drop', (e) => {
+            e.preventDefault();
+            dropzone.classList.remove('dragover');
+            
+            // Simulate processing
+            transcript.textContent = "ꯑꯗꯣꯝꯒꯤ ꯑꯣꯗꯤꯑꯣ ꯐꯥꯏꯜ ꯑꯗꯣꯝꯒꯤ ꯊꯤꯔꯛꯄꯥ ꯃꯇꯃꯗꯥ ꯑꯦꯅꯦꯂꯥꯏꯖꯒꯤꯕꯨ ꯍꯦꯟꯅꯥ ꯎꯕꯗꯥ ꯂꯩ...";
+            confidence.textContent = "Processing...";
+            
+            setTimeout(() => {
+                transcript.textContent = "ꯍꯦꯜꯂꯣꯏ, ꯑꯩꯍꯥꯛꯅꯥ ꯃꯅꯤꯄꯨꯔꯤꯒꯤ ꯑꯦꯁ.ꯑꯥꯔ꯭ꯁ ꯇꯦꯛꯅꯣꯂꯣꯖꯤꯗꯥ ꯑꯀꯨꯞꯄꯥ ꯑꯣꯏꯕꯥ ꯎꯅꯒꯗꯕꯒꯤꯗꯃꯛꯇꯥ ꯇꯔꯥꯝꯅꯥ ꯐꯣꯡꯈꯤ꯫ ꯃꯁꯤꯅꯥ ꯑꯗꯣꯝꯗꯥ ꯑꯣꯗꯤꯑꯣꯗꯒꯤ ꯇꯦꯛꯁꯇꯗꯥ ꯑꯦꯅꯦꯂꯥꯏꯖꯒꯅꯤ꯫";
+                confidence.textContent = "92%";
+            }, 2000);
+        });
+        
+        // Recording simulation
+        let isRecording = false;
+        
+        recordBtn.addEventListener('click', () => {
+            isRecording = !isRecording;
+            
+            if (isRecording) {
+                recordBtn.classList.add('recording');
+                recordStatus.textContent = "Recording... Speak now";
+                transcript.textContent = "ꯑꯦꯁ.ꯑꯥꯔ꯭ꯁ ꯁꯤꯁꯇꯦꯝꯅꯥ ꯅꯍꯥꯛꯀꯤ ꯋꯥꯍꯩꯄꯔꯦꯡꯁꯤꯡ ꯇꯔꯥꯝꯅꯥ ꯇꯥꯕꯗꯥ ꯂꯩ...";
+                confidence.textContent = "Listening...";
+            } else {
+                recordBtn.classList.remove('recording');
+                recordStatus.textContent = "Click to start recording";
+                
+                // Simulate processing after stopping recording
+                setTimeout(() => {
+                    transcript.textContent = "ꯍꯦꯜꯂꯣꯏ, ꯑꯩꯍꯥꯛꯅꯥ ꯃꯅꯤꯄꯨꯔꯤꯒꯤ ꯑꯦꯁ.ꯑꯥꯔ꯭ꯁ ꯇꯦꯛꯅꯣꯂꯣꯖꯤꯗꯥ ꯑꯀꯨꯞꯄꯥ ꯑꯣꯏꯕꯥ ꯎꯅꯒꯗꯕꯒꯤꯗꯃꯛꯇꯥ ꯇꯔꯥꯝꯅꯥ ꯐꯣꯡꯈꯤ꯫ ꯃꯁꯤꯅꯥ ꯑꯗꯣꯝꯗꯥ ꯑꯣꯗꯤꯑꯣꯗꯒꯤ ꯇꯦꯛꯁꯇꯗꯥ ꯑꯦꯅꯦꯂꯥꯏꯖꯒꯅꯤ꯫";
+                    confidence.textContent = "89%";
+                }, 1000);
+            }
+        });
+        
+        // Copy transcript text
+        copyBtn.addEventListener('click', () => {
+            const textarea = document.createElement('textarea');
+            textarea.value = transcript.textContent;
+            document.body.appendChild(textarea);
+            textarea.select();
+            document.execCommand('copy');
+            document.body.removeChild(textarea);
+            
+            // Show feedback
+            const originalText = copyBtn.textContent;
+            copyBtn.textContent = "Copied!";
+            setTimeout(() => {
+                copyBtn.textContent = originalText;
+            }, 2000);
+        });
+        
+        // Copy code buttons
+        document.querySelectorAll('.copy-code').forEach(button => {
+            button.addEventListener('click', () => {
+                const codeBlock = button.previousElementSibling.querySelector('code');
+                const textarea = document.createElement('textarea');
+                textarea.value = codeBlock.textContent;
+                document.body.appendChild(textarea);
+                textarea.select();
+                document.execCommand('copy');
+                document.body.removeChild(textarea);
+                
+                // Show feedback
+                const originalText = button.textContent;
+                button.textContent = "Copied!";
+                setTimeout(() => {
+                    button.textContent = originalText;
+                }, 2000);
+            });
+        });
+    </script>
+</body>
+</html>
